@@ -1,0 +1,15 @@
+CITY                 RCDATA "maps/city.txt"
+DRAW_V               RCDATA "out/debug/draw_v.spv"
+DRAW_F               RCDATA "out/debug/draw_f.spv"
+SIMULATE             RCDATA "out/debug/simulate.spv"
+COLLISION_REQUESTS   RCDATA "out/debug/collision_requests.spv"
+INDEX_KEYS           RCDATA "out/debug/index_keys.spv"
+INDEX_RADIX_COUNT    RCDATA "out/debug/index_radix_count.spv"
+INDEX_RADIX_SCATTER  RCDATA "out/debug/index_radix_scatter.spv"
+INDEX_MARK_RANGES    RCDATA "out/debug/index_mark_ranges.spv"
+INDEX_SCAN_LOCAL     RCDATA "out/debug/index_scan_local.spv"
+INDEX_SCAN_ADD       RCDATA "out/debug/index_scan_add.spv"
+#ifndef TRAFFIC_RELEASE
+HUD_V                RCDATA "out/debug/hud_v.spv"
+HUD_F                RCDATA "out/debug/hud_f.spv"
+#endif

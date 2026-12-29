@@ -1,0 +1,13 @@
+# A circular path with tangent-continuous links and a split receiving lane.
+traffic 1
+signal 0 4 0 0 1 2
+spline 0 lane - 20 0.6 10 0 10 5.522847 5.522847 10 0 10
+spline 1 turn 0 20 0.6 0 10 -5.522847 10 -10 5.522847 -10 0
+spline 2 lane - 20 0.6 -10.0000000 0.0000000 -10.0000000 -0.8284270 -9.8992641 -1.6333260 -9.7093733 -2.4031156
+spline 3 turn 0 20 0.6 0 -10 5.522847 -10 10 -5.522847 10 0
+spline 4 lane - 20 0.6 -9.7093733 -2.4031156 -8.6333260 -6.7652570 -4.6944199 -10.0000000 0.0000000 -10.0000000
+link 0 1
+link 1 2
+link 2 4
+link 3 0
+link 4 3
